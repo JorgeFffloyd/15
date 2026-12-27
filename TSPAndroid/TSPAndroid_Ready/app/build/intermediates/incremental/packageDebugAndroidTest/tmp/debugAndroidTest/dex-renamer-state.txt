@@ -1,0 +1,4 @@
+#Sat Dec 26 06:37:11 MSK 2026
+base.0=C\:\\Users\\shope\\Downloads\\TSPAndroid_Ready_fixed\\TSPAndroid_Ready\\app\\build\\intermediates\\dex\\debugAndroidTest\\mergeProjectDexDebugAndroidTest\\0\\classes.dex
+path.0=0/classes.dex
+renamed.0=classes.dex

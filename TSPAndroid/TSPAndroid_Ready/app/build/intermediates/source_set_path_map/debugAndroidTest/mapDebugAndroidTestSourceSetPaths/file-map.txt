@@ -1,0 +1,4 @@
+com.example.tspandroid.test.app-androidTest-0 C:\Users\shope\Downloads\TSPAndroid_Ready_fixed\TSPAndroid_Ready\app\build\generated\res\resValues\androidTest\debug
+com.example.tspandroid.test.app-mergeDebugAndroidTestResources-1 C:\Users\shope\Downloads\TSPAndroid_Ready_fixed\TSPAndroid_Ready\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.example.tspandroid.test.app-mergeDebugAndroidTestResources-2 C:\Users\shope\Downloads\TSPAndroid_Ready_fixed\TSPAndroid_Ready\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.example.tspandroid.test.app-debugAndroidTest-3 C:\Users\shope\Downloads\TSPAndroid_Ready_fixed\TSPAndroid_Ready\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources
